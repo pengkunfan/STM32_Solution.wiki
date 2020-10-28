@@ -1,0 +1,14 @@
+Welcome to the STM32_Solution wiki!
+
+irq :
+
+https://www.cnblogs.com/reality-soul/articles/4730133.html wait_event_interruptible() 和 wake_up()的使用 
+http://blog.sina.com.cn/s/blog_4770ef020101h45d.html Linux使用wait_event_interruptible（）睡眠进程
+https://blog.csdn.net/morixinguan/article/details/69666935 gpio irq
+https://developer.aliyun.com/article/30140 linux驱动开发--中断：tasklet实现中断底半部
+https://www.iteedu.com/categories/%E6%9E%B6%E6%9E%84/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/ 消息队列分类
+https://readthedocs.org/projects/kernel/downloads/ 
+file:///D:/360%E5%AE%89%E5%85%A8%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD/kernel-readthedocs-io-en-sphinx-samples/index.html#c.threadgroup_change_begin
+https://kernel.readthedocs.io/en/sphinx-samples/kernel-api.html
+https://blog.csdn.net/CrazyHeroZK/article/details/87361308 
+https://blog.csdn.net/futurewu/article/details/80814967 linux kernel API 汇总
